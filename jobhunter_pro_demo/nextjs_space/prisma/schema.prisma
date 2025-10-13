@@ -1,0 +1,52 @@
+generator client {
+    provider = "prisma-client-js"
+    binaryTargets = ["native", "linux-musl-arm64-openssl-3.0.x"]
+    output = "/home/ubuntu/jobhunter_pro_demo/nextjs_space/node_modules/.prisma/client"
+}
+
+datasource db {
+    provider = "postgresql"
+    url      = env("DATABASE_URL")
+}
+
+model DemoRequest {
+  id              String   @id @default(cuid())
+  email           String
+  jobTitle        String
+  skills          String[] // Array of skills
+  experience      Int      // Years of experience
+  locations       String[] // Array of preferred locations  
+  contractTypes   String[] // Array of contract types (C2C, C2H, W2, 1099)
+  atsThreshold    Int      // ATS threshold percentage
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+}
+
+model JobListing {
+  id              String   @id @default(cuid())
+  title           String
+  company         String
+  companyLogo     String?  // URL to company logo
+  location        String
+  salaryMin       Int?
+  salaryMax       Int?
+  contractType    String   // C2C, C2H, W2, 1099
+  description     String
+  requirements    String[] // Array of required skills/requirements
+  atsScore        Int      // Calculated ATS score (0-100)
+  applyUrl        String
+  isRemote        Boolean  @default(false)
+  experienceLevel String   // Entry, Mid, Senior
+  postedDate      DateTime @default(now())
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+}
+
+model Analytics {
+  id            String   @id @default(cuid())
+  event         String   // Event type (demo_run, email_sent, github_click, etc.)
+  metadata      Json?    // Additional event data
+  ipAddress     String?
+  userAgent     String?
+  createdAt     DateTime @default(now())
+}
