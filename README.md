@@ -3,7 +3,7 @@
 An automated job search system that searches multiple platforms, calculates ATS (Applicant Tracking System) compatibility scores, and delivers personalized job recommendations via email.
 
 # 🌟 Live Demo
-Try the Live Website<a href="<https://jobsearch.abacusai.app" target="_blank"></a>
+Try the Live Website(https://jobsearch.abacusai.app)
 
 ## 📋 Overview
 
