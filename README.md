@@ -2,6 +2,9 @@
 
 An automated job search system that searches multiple platforms, calculates ATS (Applicant Tracking System) compatibility scores, and delivers personalized job recommendations via email.
 
+🌟 Live Demo
+Try the Live Website(https://jobsearch.abacusai.app)
+
 ## 📋 Overview
 
 This project automates the job search process for contract opportunities (C2C, C2H) by:
