@@ -250,18 +250,13 @@ Contributions are welcome! Please:
 4. Push to the branch
 5. Open a Pull Request
 
-## 📄 License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
 
 ## 👤 Author
 
 **Senior Full Stack Developer**
 - Email: sivad5712@gmail.com
-- LinkedIn: [Your Profile]
-- GitHub: [Your GitHub]
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 - Thanks to all job search platforms for their data
 - Open source community for tools and libraries
